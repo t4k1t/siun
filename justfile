@@ -1,6 +1,9 @@
 alias cov := coverage
 alias ta := testall
 
+@list:
+    just -l
+
 # Run unit tests with coverage generation
 @test *FLAGS:
     uv run --frozen coverage run -m pytest -m "not feature_notification and not feature_news" {{FLAGS}}
