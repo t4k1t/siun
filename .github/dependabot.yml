@@ -5,3 +5,15 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      dev-deps:
+        patterns:
+          - "ruff*"
+          - "pytest*"
+          - "coverage*"
+          - "pytest-subprocess*"
+          - "pyinstrument*"
+          - "ty*"
+      all-deps:
+        patterns:
+          - "*"
