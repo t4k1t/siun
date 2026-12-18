@@ -24,7 +24,7 @@ alias ta := testall
 # Clean dist
 @clean:
     echo "Cleaning up existing artifacts…"
-    rm -f "dist/*.{tar.gz,whl}"
+    rm -f dist/*.{tar.gz,whl}
 
 # Build dist
 @build: clean
